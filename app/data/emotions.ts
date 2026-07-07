@@ -1,0 +1,58 @@
+export const emotions = [
+  {
+    id: "love",
+    title: "אהבה",
+    icon: "❤️",
+    description: "משפטים על אהבה וקשר",
+    color: "#FCE7F3",
+  },
+  {
+    id: "breakup",
+    title: "פרידה",
+    icon: "💔",
+    description: "מילים לרגעים של שינוי ושחרור",
+    color: "#FEE2E2",
+  },
+  {
+    id: "motivation",
+    title: "מוטיבציה",
+    icon: "🔥",
+    description: "משפטים שנותנים כוח להמשיך",
+    color: "#FEF3C7",
+  },
+  {
+    id: "new-start",
+    title: "התחלה חדשה",
+    icon: "🌱",
+    description: "לפתוח דף חדש",
+    color: "#DCFCE7",
+  },
+  {
+    id: "missing",
+    title: "געגוע",
+    icon: "🌙",
+    description: "לרגעים של מחשבה וזיכרון",
+    color: "#EDE9FE",
+  },
+  {
+    id: "faith",
+    title: "אמונה",
+    icon: "🙏",
+    description: "כוח פנימי ותקווה",
+    color: "#DBEAFE",
+  },
+  {
+    id: "happiness",
+    title: "שמחה",
+    icon: "✨",
+    description: "רגעים טובים וחיוביים",
+    color: "#FEF9C3",
+  },
+  {
+    id: "family",
+    title: "משפחה",
+    icon: "🏡",
+    description: "אהבה שלא תלויה בדבר",
+    color: "#FCE7F3",
+  },
+];
